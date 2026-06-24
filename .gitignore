@@ -1,2 +1,10 @@
 guides
 *.html
+kriteria2
+mlartifacts
+mlruns
+Workflow-*
+Monitoring-*
+.commandcode
+*.zip
+
